@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Connexion TikTok – myMarketerTeam</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .valeur {
+      font-family: Consolas, monospace;
+      font-size: 14px;
+      background: var(--surface-tint);
+      border-radius: var(--rayon-md);
+      padding: var(--espace-3) var(--espace-4);
+      word-break: break-all;
+      margin: var(--espace-2) 0 var(--espace-4);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      line-height: 18px;
+      font-weight: 500;
+      padding: var(--espace-1) var(--espace-2);
+      border-radius: var(--rayon-sm);
+    }
+    .badge-succes { color: #137A4B; background: #E3F5EC; }
+    .badge-erreur { color: #C62839; background: #FDE7E9; }
+    .etiquette { font-size: 13px; line-height: 18px; font-weight: 500; color: var(--ink-muted); }
+    button.bouton { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html"><img src="assets/logo.png" alt="myMarketerTeam"></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="conteneur">
+      <article class="document">
+        <h1>Connexion TikTok</h1>
+        <div id="resultat"><p class="texte-petit">Lecture de la réponse de TikTok…</p></div>
+      </article>
+    </div>
+  </main>
+
+  <script>
+    const p = new URLSearchParams(window.location.search);
+    const code = p.get('code');
+    const state = p.get('state');
+    const erreur = p.get('error');
+    const zone = document.getElementById('resultat');
+
+    function bloc(label, valeur) {
+      return '<p class="etiquette">' + label + '</p><div class="valeur">' +
+        String(valeur).replace(/[<>&"]/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c])) + '</div>';
+    }
+
+    if (code) {
+      zone.innerHTML =
+        '<p><span class="badge badge-succes">Autorisé</span></p>' +
+        '<p>Votre compte TikTok a autorisé myMarketerTeam. Copiez le code ci-dessous pour terminer la connexion. Il expire en quelques minutes.</p>' +
+        bloc('Code d\'autorisation', code) +
+        (state ? bloc('State', state) : '') +
+        '<button class="bouton bouton-primaire" id="copier">Copier le code</button>';
+      document.getElementById('copier').addEventListener('click', function () {
+        navigator.clipboard.writeText(code).then(() => { this.textContent = 'Code copié'; });
+      });
+    } else if (erreur) {
+      zone.innerHTML =
+        '<p><span class="badge badge-erreur">Refusé</span></p>' +
+        '<p>La connexion n\'a pas abouti. Relancez l\'autorisation depuis myMarketerTeam.</p>' +
+        bloc('Erreur', erreur) +
+        (p.get('error_description') ? bloc('Détail', p.get('error_description')) : '');
+    } else {
+      zone.innerHTML = '<p>Aucune réponse de TikTok sur cette page. Lancez la connexion depuis myMarketerTeam.</p>';
+    }
+  </script>
+</body>
+</html>
