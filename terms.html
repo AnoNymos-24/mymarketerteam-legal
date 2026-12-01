@@ -1,0 +1,326 @@
+/* myMarketerTeam – styles conformes à la charte graphique v1.1 (novembre 2026) */
+
+:root {
+  /* Couleurs d'interface – thème clair */
+  --surface: #F8FAFF;
+  --surface-raised: #FFFFFF;
+  --surface-tint: #E6E9FF;
+  --line: #D3D8F0;
+  --line-strong: #7F86B0;
+  --ink: #0B0F3B;
+  --ink-muted: #4A507A;
+  --violet: #7A3BFF;
+  --violet-texte: #6A2BEF;
+  --electrique: #00B4FF;
+  --lien: #0060C0;
+  --on-violet: #FFFFFF;
+  --focus: #7A3BFF;
+
+  /* Espacements (multiples de 4 px) */
+  --espace-1: 4px;
+  --espace-2: 8px;
+  --espace-3: 12px;
+  --espace-4: 16px;
+  --espace-6: 24px;
+  --espace-8: 32px;
+  --espace-12: 48px;
+  --espace-16: 64px;
+
+  /* Rayons */
+  --rayon-sm: 6px;
+  --rayon-md: 10px;
+  --rayon-lg: 16px;
+
+  --ombre: 0 4px 20px rgba(11, 15, 59, 0.06);
+  --degrade: linear-gradient(90deg, #7A3BFF, #00B4FF);
+
+  --police-titre: "Montserrat", system-ui, sans-serif;
+  --police-texte: "Inter", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--police-texte);
+  font-size: 16px;
+  line-height: 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+a { color: var(--lien); }
+
+a:focus-visible,
+.bouton:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.conteneur {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 var(--espace-4);
+}
+
+/* En-tête */
+.entete {
+  background: var(--surface-raised);
+  border-bottom: 1px solid var(--line);
+}
+
+.entete .conteneur {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--espace-4);
+  padding-top: var(--espace-4);
+  padding-bottom: var(--espace-4);
+}
+
+.entete .logo img {
+  display: block;
+  width: 220px;
+  height: auto;
+  padding: var(--espace-2) 0; /* zone de protection */
+}
+
+.entete nav {
+  display: flex;
+  gap: var(--espace-6);
+  flex-wrap: wrap;
+}
+
+.entete nav a {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+
+.entete nav a:hover,
+.entete nav a[aria-current="page"] {
+  color: var(--violet-texte);
+}
+
+/* Titres */
+h1, h2, h3 {
+  font-family: var(--police-titre);
+  color: var(--ink);
+}
+
+.titre-affiche {
+  font-size: 48px;
+  line-height: 56px;
+  font-weight: 700;
+  margin: 0 0 var(--espace-4);
+}
+
+h1 {
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 700;
+  margin: 0 0 var(--espace-2);
+}
+
+h2 {
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 600;
+  margin: var(--espace-12) 0 var(--espace-4);
+}
+
+h3 {
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 600;
+  margin: var(--espace-8) 0 var(--espace-2);
+}
+
+.texte-grand {
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--ink-muted);
+}
+
+.texte-petit {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--ink-muted);
+}
+
+main { padding: var(--espace-12) 0 var(--espace-16); }
+
+/* Accueil */
+.accueil {
+  text-align: center;
+  padding: var(--espace-16) 0 var(--espace-12);
+}
+
+.accueil .texte-grand {
+  max-width: 640px;
+  margin: 0 auto var(--espace-8);
+}
+
+.trait-degrade {
+  width: 120px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--degrade);
+  margin: var(--espace-8) auto 0;
+}
+
+.actions {
+  display: flex;
+  gap: var(--espace-2);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Boutons */
+.bouton {
+  display: inline-block;
+  font-family: var(--police-titre);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  padding: var(--espace-3) var(--espace-6);
+  border-radius: 999px;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.bouton-primaire {
+  background: var(--violet);
+  color: var(--on-violet);
+}
+
+.bouton-secondaire {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+/* Cartes */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--espace-4);
+}
+
+.carte {
+  background: var(--surface-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--rayon-lg);
+  padding: var(--espace-6);
+  box-shadow: var(--ombre);
+}
+
+.carte h3 {
+  margin-top: var(--espace-3);
+}
+
+.carte p { margin-bottom: 0; color: var(--ink-muted); }
+
+.icone {
+  width: 24px;
+  height: 24px;
+  color: var(--violet-texte);
+  stroke-width: 1.75;
+}
+
+.bandeau {
+  background: var(--surface-tint);
+  border-radius: var(--rayon-lg);
+  padding: var(--espace-6);
+  margin-top: var(--espace-12);
+}
+
+.bandeau h2 { margin-top: 0; font-size: 22px; line-height: 30px; }
+
+/* Pages juridiques */
+.document {
+  background: var(--surface-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--rayon-lg);
+  padding: var(--espace-8) var(--espace-8) var(--espace-12);
+  box-shadow: var(--ombre);
+}
+
+.document ul { padding-left: var(--espace-6); }
+.document li { margin-bottom: var(--espace-2); }
+
+.mention {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.langue {
+  display: inline-block;
+  margin: var(--espace-4) 0 var(--espace-2);
+  font-size: 14px;
+}
+
+.sommaire {
+  background: var(--surface-tint);
+  border-radius: var(--rayon-md);
+  padding: var(--espace-4) var(--espace-6);
+  margin: var(--espace-6) 0;
+}
+
+.sommaire ol { margin: 0; padding-left: var(--espace-6); }
+
+.separateur {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: var(--espace-16) 0 var(--espace-8);
+}
+
+/* Pied de page */
+.pied {
+  background: var(--ink);
+  color: #B3B8DE;
+  padding: var(--espace-12) 0 var(--espace-8);
+}
+
+.pied .conteneur {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espace-6);
+}
+
+.pied img {
+  width: 260px;
+  height: auto;
+}
+
+.pied nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-2);
+}
+
+.pied a {
+  color: #F8FAFF;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.pied .legende {
+  width: 100%;
+  font-size: 12px;
+  line-height: 16px;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .titre-affiche { font-size: 36px; line-height: 44px; }
+  h1 { font-size: 28px; line-height: 36px; }
+  .document { padding: var(--espace-6) var(--espace-4); }
+}
