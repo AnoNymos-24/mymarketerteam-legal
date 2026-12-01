@@ -1,326 +1,134 @@
-/* myMarketerTeam – styles conformes à la charte graphique v1.1 (novembre 2026) */
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conditions d'utilisation – myMarketerTeam</title>
+  <meta name="description" content="Conditions d'utilisation de la plateforme myMarketerTeam.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html"><img src="assets/logo.png" alt="myMarketerTeam"></a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="terms.html" aria-current="page">Conditions d'utilisation</a>
+        <a href="privacy.html">Confidentialité</a>
+      </nav>
+    </div>
+  </header>
 
-:root {
-  /* Couleurs d'interface – thème clair */
-  --surface: #F8FAFF;
-  --surface-raised: #FFFFFF;
-  --surface-tint: #E6E9FF;
-  --line: #D3D8F0;
-  --line-strong: #7F86B0;
-  --ink: #0B0F3B;
-  --ink-muted: #4A507A;
-  --violet: #7A3BFF;
-  --violet-texte: #6A2BEF;
-  --electrique: #00B4FF;
-  --lien: #0060C0;
-  --on-violet: #FFFFFF;
-  --focus: #7A3BFF;
+  <main>
+    <div class="conteneur">
+      <article class="document">
+        <h1>Conditions d'utilisation</h1>
+        <p class="mention">Dernière mise à jour : 1er décembre 2026</p>
+        <a class="langue" href="#english">English version below</a>
 
-  /* Espacements (multiples de 4 px) */
-  --espace-1: 4px;
-  --espace-2: 8px;
-  --espace-3: 12px;
-  --espace-4: 16px;
-  --espace-6: 24px;
-  --espace-8: 32px;
-  --espace-12: 48px;
-  --espace-16: 64px;
+        <p>Ces conditions encadrent l'utilisation de la plateforme myMarketerTeam, éditée par MPOY ITOUA Stanchy Dieuveil, Tunis, Tunisie. Contact : <a href="mailto:VOTRE_EMAIL">VOTRE_EMAIL</a>. En créant un compte ou en utilisant la plateforme, vous acceptez ces conditions.</p>
 
-  /* Rayons */
-  --rayon-sm: 6px;
-  --rayon-md: 10px;
-  --rayon-lg: 16px;
+        <nav class="sommaire" aria-label="Sommaire">
+          <ol>
+            <li><a href="#service">Le service</a></li>
+            <li><a href="#compte">Compte et accès</a></li>
+            <li><a href="#reseaux">Connexion aux réseaux sociaux</a></li>
+            <li><a href="#contenu">Votre contenu</a></li>
+            <li><a href="#ia">Contenu généré par IA</a></li>
+            <li><a href="#interdits">Usages interdits</a></li>
+            <li><a href="#responsabilite">Disponibilité et responsabilité</a></li>
+            <li><a href="#resiliation">Résiliation</a></li>
+          </ol>
+        </nav>
 
-  --ombre: 0 4px 20px rgba(11, 15, 59, 0.06);
-  --degrade: linear-gradient(90deg, #7A3BFF, #00B4FF);
+        <h2 id="service">1. Le service</h2>
+        <p>myMarketerTeam aide les entreprises à planifier, créer et publier leur contenu marketing sur les réseaux sociaux (Facebook, Instagram, WhatsApp et TikTok) depuis une seule plateforme, et à suivre les résultats de leurs publications. La plateforme est actuellement en développement : certaines fonctionnalités peuvent évoluer ou être indisponibles.</p>
 
-  --police-titre: "Montserrat", system-ui, sans-serif;
-  --police-texte: "Inter", system-ui, sans-serif;
-}
+        <h2 id="compte">2. Compte et accès</h2>
+        <ul>
+          <li>La plateforme est réservée aux entreprises et aux personnes de 18 ans ou plus.</li>
+          <li>Vous fournissez des informations exactes et gardez votre mot de passe confidentiel.</li>
+          <li>Vous êtes responsable des actions réalisées depuis votre compte et des membres de votre équipe que vous y invitez.</li>
+        </ul>
 
-* { box-sizing: border-box; }
+        <h2 id="reseaux">3. Connexion aux réseaux sociaux</h2>
+        <p>Lorsque vous connectez un compte TikTok, Facebook, Instagram ou WhatsApp, vous autorisez myMarketerTeam à agir pour votre compte, dans la limite des autorisations accordées. Aucun contenu n'est publié sans votre validation. Vous restez soumis aux conditions de chaque réseau social, notamment les <a href="https://www.tiktok.com/legal/terms-of-service">conditions de TikTok</a> et les <a href="https://www.facebook.com/terms.php">conditions de Meta</a>. Vous pouvez retirer l'accès à tout moment depuis la plateforme ou depuis les paramètres du réseau concerné.</p>
 
-body {
-  margin: 0;
-  background: var(--surface);
-  color: var(--ink);
-  font-family: var(--police-texte);
-  font-size: 16px;
-  line-height: 24px;
-  font-variant-numeric: tabular-nums;
-}
+        <h2 id="contenu">4. Votre contenu</h2>
+        <p>Vous restez propriétaire du contenu que vous importez ou publiez. Vous accordez à myMarketerTeam le droit limité de le stocker, de le traiter et de le transmettre aux réseaux que vous avez choisis, uniquement pour fournir le service. Vous garantissez disposer des droits nécessaires sur ce contenu (textes, images, musiques, vidéos).</p>
 
-a { color: var(--lien); }
+        <h2 id="ia">5. Contenu généré par IA</h2>
+        <p>La plateforme propose du contenu généré par intelligence artificielle. Ce contenu peut contenir des erreurs : vous devez le relire et le valider avant publication, et vous êtes responsable de ce que vous publiez. Le traitement des données par l'IA est décrit dans la <a href="privacy.html#ia">politique de confidentialité</a>.</p>
 
-a:focus-visible,
-.bouton:focus-visible {
-  outline: 2px solid var(--focus);
-  outline-offset: 2px;
-}
+        <h2 id="interdits">6. Usages interdits</h2>
+        <p>Il est interdit d'utiliser la plateforme pour :</p>
+        <ul>
+          <li>publier du contenu illégal, trompeur, haineux, violent ou portant atteinte aux droits d'autrui ;</li>
+          <li>envoyer du spam ou des messages non sollicités ;</li>
+          <li>contourner les règles ou les limites des réseaux sociaux ;</li>
+          <li>tenter d'accéder aux données d'une autre entreprise ou de perturber le fonctionnement de la plateforme.</li>
+        </ul>
 
-.conteneur {
-  max-width: 920px;
-  margin: 0 auto;
-  padding: 0 var(--espace-4);
-}
+        <h2 id="responsabilite">7. Disponibilité et responsabilité</h2>
+        <p>Le service est fourni « en l'état ». Nous faisons nos meilleurs efforts pour qu'il reste disponible et sécurisé, sans pouvoir garantir une disponibilité continue. myMarketerTeam n'est pas responsable des décisions, interruptions ou modifications des réseaux sociaux, ni des résultats commerciaux de vos publications.</p>
 
-/* En-tête */
-.entete {
-  background: var(--surface-raised);
-  border-bottom: 1px solid var(--line);
-}
+        <h2 id="resiliation">8. Résiliation</h2>
+        <p>Vous pouvez fermer votre compte à tout moment depuis Profil, puis Supprimer mon compte. Nous pouvons suspendre un compte qui ne respecte pas ces conditions. Vos données sont alors supprimées comme décrit dans la <a href="privacy.html#suppression">politique de confidentialité</a>.</p>
 
-.entete .conteneur {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: var(--espace-4);
-  padding-top: var(--espace-4);
-  padding-bottom: var(--espace-4);
-}
+        <h2>9. Modifications et droit applicable</h2>
+        <p>Ces conditions peuvent évoluer. La date de mise à jour figure en haut de la page, et toute modification importante vous sera signalée. Ces conditions sont régies par le droit tunisien.</p>
 
-.entete .logo img {
-  display: block;
-  width: 220px;
-  height: auto;
-  padding: var(--espace-2) 0; /* zone de protection */
-}
+        <hr class="separateur" id="english">
 
-.entete nav {
-  display: flex;
-  gap: var(--espace-6);
-  flex-wrap: wrap;
-}
+        <div lang="en">
+          <h1>Terms of Service</h1>
+          <p class="mention">Last updated: December 1, 2026</p>
+          <p>These terms govern the use of the myMarketerTeam platform, operated by MPOY ITOUA Stanchy Dieuveil, Tunis, Tunisia. Contact: <a href="mailto:VOTRE_EMAIL">VOTRE_EMAIL</a>. By creating an account or using the platform, you accept these terms.</p>
 
-.entete nav a {
-  font-size: 14px;
-  line-height: 20px;
-  color: var(--ink-muted);
-  text-decoration: none;
-}
+          <h2>1. The service</h2>
+          <p>myMarketerTeam helps businesses plan, create and publish marketing content on social networks (Facebook, Instagram, WhatsApp and TikTok) from a single platform, and track the results. The platform is under development and features may change.</p>
 
-.entete nav a:hover,
-.entete nav a[aria-current="page"] {
-  color: var(--violet-texte);
-}
+          <h2>2. Account</h2>
+          <p>The platform is intended for businesses and people aged 18 or over. You must provide accurate information, keep your password confidential, and you are responsible for activity on your account.</p>
 
-/* Titres */
-h1, h2, h3 {
-  font-family: var(--police-titre);
-  color: var(--ink);
-}
+          <h2>3. Connected social networks</h2>
+          <p>When you connect a TikTok, Facebook, Instagram or WhatsApp account, you authorize myMarketerTeam to act on your behalf within the permissions you grant. Nothing is published without your approval. You remain bound by each network's terms, including <a href="https://www.tiktok.com/legal/terms-of-service">TikTok's Terms of Service</a> and <a href="https://www.facebook.com/terms.php">Meta's Terms</a>, and you can revoke access at any time.</p>
 
-.titre-affiche {
-  font-size: 48px;
-  line-height: 56px;
-  font-weight: 700;
-  margin: 0 0 var(--espace-4);
-}
+          <h2>4. Your content</h2>
+          <p>You keep ownership of your content. You grant myMarketerTeam a limited right to store, process and send it to the networks you choose, solely to provide the service. You confirm you hold the necessary rights to it.</p>
 
-h1 {
-  font-size: 36px;
-  line-height: 44px;
-  font-weight: 700;
-  margin: 0 0 var(--espace-2);
-}
+          <h2>5. AI-generated content</h2>
+          <p>AI-generated content may contain errors. You must review and approve it before publishing and you are responsible for what you publish.</p>
 
-h2 {
-  font-size: 28px;
-  line-height: 36px;
-  font-weight: 600;
-  margin: var(--espace-12) 0 var(--espace-4);
-}
+          <h2>6. Prohibited use</h2>
+          <p>You may not use the platform to publish illegal, misleading, hateful or infringing content, send spam, circumvent social network rules, or access other companies' data or disrupt the platform.</p>
 
-h3 {
-  font-size: 22px;
-  line-height: 30px;
-  font-weight: 600;
-  margin: var(--espace-8) 0 var(--espace-2);
-}
+          <h2>7. Availability and liability</h2>
+          <p>The service is provided "as is". We do our best to keep it available and secure but cannot guarantee uninterrupted service, and we are not responsible for decisions or outages of social networks or for the business results of your posts.</p>
 
-.texte-grand {
-  font-size: 18px;
-  line-height: 28px;
-  color: var(--ink-muted);
-}
+          <h2>8. Termination and changes</h2>
+          <p>You can close your account at any time from Profile, then Delete my account. We may suspend accounts that breach these terms. These terms may change; the update date is shown at the top. They are governed by Tunisian law.</p>
+        </div>
+      </article>
+    </div>
+  </main>
 
-.texte-petit {
-  font-size: 14px;
-  line-height: 20px;
-  color: var(--ink-muted);
-}
-
-main { padding: var(--espace-12) 0 var(--espace-16); }
-
-/* Accueil */
-.accueil {
-  text-align: center;
-  padding: var(--espace-16) 0 var(--espace-12);
-}
-
-.accueil .texte-grand {
-  max-width: 640px;
-  margin: 0 auto var(--espace-8);
-}
-
-.trait-degrade {
-  width: 120px;
-  height: 4px;
-  border-radius: 999px;
-  background: var(--degrade);
-  margin: var(--espace-8) auto 0;
-}
-
-.actions {
-  display: flex;
-  gap: var(--espace-2);
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-/* Boutons */
-.bouton {
-  display: inline-block;
-  font-family: var(--police-titre);
-  font-size: 15px;
-  line-height: 20px;
-  font-weight: 600;
-  padding: var(--espace-3) var(--espace-6);
-  border-radius: 999px;
-  text-decoration: none;
-  border: 1px solid transparent;
-}
-
-.bouton-primaire {
-  background: var(--violet);
-  color: var(--on-violet);
-}
-
-.bouton-secondaire {
-  background: transparent;
-  color: var(--ink);
-  border-color: var(--line-strong);
-}
-
-/* Cartes */
-.grille {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: var(--espace-4);
-}
-
-.carte {
-  background: var(--surface-raised);
-  border: 1px solid var(--line);
-  border-radius: var(--rayon-lg);
-  padding: var(--espace-6);
-  box-shadow: var(--ombre);
-}
-
-.carte h3 {
-  margin-top: var(--espace-3);
-}
-
-.carte p { margin-bottom: 0; color: var(--ink-muted); }
-
-.icone {
-  width: 24px;
-  height: 24px;
-  color: var(--violet-texte);
-  stroke-width: 1.75;
-}
-
-.bandeau {
-  background: var(--surface-tint);
-  border-radius: var(--rayon-lg);
-  padding: var(--espace-6);
-  margin-top: var(--espace-12);
-}
-
-.bandeau h2 { margin-top: 0; font-size: 22px; line-height: 30px; }
-
-/* Pages juridiques */
-.document {
-  background: var(--surface-raised);
-  border: 1px solid var(--line);
-  border-radius: var(--rayon-lg);
-  padding: var(--espace-8) var(--espace-8) var(--espace-12);
-  box-shadow: var(--ombre);
-}
-
-.document ul { padding-left: var(--espace-6); }
-.document li { margin-bottom: var(--espace-2); }
-
-.mention {
-  font-size: 13px;
-  line-height: 18px;
-  font-weight: 500;
-  color: var(--ink-muted);
-}
-
-.langue {
-  display: inline-block;
-  margin: var(--espace-4) 0 var(--espace-2);
-  font-size: 14px;
-}
-
-.sommaire {
-  background: var(--surface-tint);
-  border-radius: var(--rayon-md);
-  padding: var(--espace-4) var(--espace-6);
-  margin: var(--espace-6) 0;
-}
-
-.sommaire ol { margin: 0; padding-left: var(--espace-6); }
-
-.separateur {
-  border: none;
-  border-top: 1px solid var(--line);
-  margin: var(--espace-16) 0 var(--espace-8);
-}
-
-/* Pied de page */
-.pied {
-  background: var(--ink);
-  color: #B3B8DE;
-  padding: var(--espace-12) 0 var(--espace-8);
-}
-
-.pied .conteneur {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: var(--espace-6);
-}
-
-.pied img {
-  width: 260px;
-  height: auto;
-}
-
-.pied nav {
-  display: flex;
-  flex-direction: column;
-  gap: var(--espace-2);
-}
-
-.pied a {
-  color: #F8FAFF;
-  font-size: 14px;
-  line-height: 20px;
-}
-
-.pied .legende {
-  width: 100%;
-  font-size: 12px;
-  line-height: 16px;
-  margin: 0;
-}
-
-@media (max-width: 600px) {
-  .titre-affiche { font-size: 36px; line-height: 44px; }
-  h1 { font-size: 28px; line-height: 36px; }
-  .document { padding: var(--espace-6) var(--espace-4); }
-}
+  <footer class="pied">
+    <div class="conteneur">
+      <img src="assets/logo-inverse.png" alt="myMarketerTeam – Une équipe marketing à votre service">
+      <nav aria-label="Liens légaux">
+        <a href="terms.html">Conditions d'utilisation</a>
+        <a href="privacy.html">Politique de confidentialité</a>
+        <a href="privacy.html#suppression">Suppression des données</a>
+        <a href="mailto:VOTRE_EMAIL">VOTRE_EMAIL</a>
+      </nav>
+      <p class="legende">© 2026 myMarketerTeam. Tunis, Tunisie.</p>
+    </div>
+  </footer>
+</body>
+</html>
